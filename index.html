@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ImpactLink Dashboard</title>
+</head>
+<body>
+
+<h1>ImpactLink Dashboard</h1>
+
+<button onclick="logout()">Logout</button>
+
+<div id="message"></div>
+
+<!-- LOGIN -->
+<h2>Register</h2>
+<input id="regUser" placeholder="Username">
+<input id="regPass" type="password" placeholder="Password">
+<button onclick="register()">Register</button>
+
+<h2>Login</h2>
+<input id="loginUser" placeholder="Username">
+<input id="loginPass" type="password">
+<button onclick="login()">Login</button>
+
+<hr>
+
+<!-- STATS -->
+<div>
+    <h3>Total Children: <span id="totalChildren">0</span></h3>
+    <h3>Total Fees: <span id="totalFees">0</span></h3>
+    <h3>Supported: <span id="supportedCount">0</span></h3>
+</div>
+
+<hr>
+
+<!-- ADD CHILD -->
+<h2>Add Child</h2>
+<input id="name" placeholder="Name">
+<input id="age" placeholder="Age">
+<input id="school" placeholder="School">
+<input id="fee" placeholder="Fee">
+<button onclick="addChild()">Add</button>
+
+<hr>
+
+<!-- LIST -->
+<h2>Children</h2>
+<div id="children-list"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

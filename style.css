@@ -1,0 +1,22 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    background-color: #f4f4f4;
+}
+
+.child-card {
+    background: white;
+    margin: 20px auto;
+    padding: 15px;
+    width: 250px;
+    border-radius: 10px;
+}
+
+button {
+    padding: 10px;
+    background-color: green;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin: 5px;
+}
